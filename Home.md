@@ -1,5 +1,5 @@
 Welcome to the project-1 wiki!
 
-This week I worked on my very first programming project in Python: building a simple calculator. Since I was starting from scratch, I had to learn the absolute basics of coding — things like how to take user input, how to print results, and how to use variables and data types such as floats. I also explored how to handle errors, like invalid entries.
+This week I finished up my first Python programming project, a simple calculator. I had to learn the very basics of coding, because I was starting from zero. Like how to take user input, how to print results, and how to use variables and data types like floats. I also explored how to deal with errors, such as invalid inputs.
 
-The main focus was to create a calculator program that could perform addition, subtraction, multiplication, and division. Along the way, I learned how Python works at a fundamental level and gained confidence in writing code that actually runs.
+The primary objective was to create a calculator program capable of performing addition, subtraction, multiplication, and division. Along the way, I got to learn how Python actually works at a fundamental level and got confident writing code that actually runs.
